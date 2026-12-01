@@ -16,6 +16,12 @@ A keyboard application with typing tips, currently under active development and 
 
 ---
 
+## Logo
+
+The polyTap logo is the exclusive property of alrowilde. Limited fair use is allowed for documentation, tutorials, and non-commercial attribution. See [`logos/copyRight.md`](https://github.com/alrowilde/polyTap/blob/main/logos/copyRight.md) for details.
+
+---
+
 ## Status
 
 Work in progress. Features are being developed and refined.
