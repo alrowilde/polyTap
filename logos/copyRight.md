@@ -17,4 +17,4 @@ No rights are granted to use, copy, modify, or distribute the logo without prior
 - **Documentation, tutorials & demos**: Third-party developers may include the unmodified logo or screenshots containing it in integration tutorials, video demonstrations, or community documentation when referring to polytap.
 - **Non-commercial community attribution**: Contributors may mention their involvement with polytap on personal blogs or other non-commercial displays.
 
-**Repository:** https://github.com/alrowilde/polytap
+**Repository:** https://github.com/alrowilde/polyTap
